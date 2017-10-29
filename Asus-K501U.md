@@ -25,3 +25,11 @@ to
 ### 3. Restart computer.
 
 [[source]](https://askubuntu.com/questions/813304/screen-brightness-keys-not-working-fn-f5-f6)
+
+## Disable touchpad whenever a mouse is connected
+
+### In a Terminal:
+
+`gsettings set org.gnome.desktop.peripherals.touchpad send-events disabled-on-external-mouse`
+
+[[source]](https://askubuntu.com/questions/787433/how-do-i-disable-touchpad-when-using-a-mouse)
