@@ -1,8 +1,27 @@
-### How to fix/unblock the wifi
-In a Terminal:
+## How to fix/unblock the wifi
+### In a Terminal:
 
 `echo "options asus_nb_wmi wapf=1" | sudo tee /etc/modprobe.d/asus_nb_wmi.conf`
 
 [[source]](https://askubuntu.com/questions/814133/asus-k501u-wifi-hard-blocked)
 
+## How to enable backlight for keyboard AND screen
+### 1. In the terminal:
 
+`sudo gedit /etc/default/grub`
+
+Change
+
+`GRUB_CMDLINE_LINUX_DEFAULT="quiet splash"`
+
+to
+
+`GRUB_CMDLINE_LINUX_DEFAULT="quiet splash acpi_osi="`
+
+### 2. Then, save the file.
+
+`sudo update-grub`
+
+### 3. Restart computer.
+
+[[source]](https://askubuntu.com/questions/813304/screen-brightness-keys-not-working-fn-f5-f6)
