@@ -33,3 +33,15 @@ to
 `gsettings set org.gnome.desktop.peripherals.touchpad send-events disabled-on-external-mouse`
 
 [[source]](https://askubuntu.com/questions/787433/how-do-i-disable-touchpad-when-using-a-mouse)
+
+## Bumblebee for Nvidia
+[Step 1] (https://github.com/Bumblebee-Project/Bumblebee/issues/580#issuecomment-44201413)
+
+
+[Step 2] (https://github.com/Bumblebee-Project/Bumblebee/issues/580#issuecomment-44201413):
+I got around this by appending "Screen" section to `/etc/bumblebee/xorg.conf.nvidia`:
+
+`Section "Screen"
+    Identifier "Default Screen"
+    Device "DiscreteNvidia"
+EndSection`
